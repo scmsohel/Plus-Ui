@@ -1,0 +1,794 @@
+
+<!--[ Explicitly sets post thumbnail ]-->
+<!--[
+  <div class='separator'><img src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisKzw9saLW9Aja_oQ00fxuP-0TABKYTI6qx3R4POfZ3r9GmlcZsRtOe_-9pECf3dAyGqEvjd8ACHe0xjfcpYhSZOSoJqdrXuPBhKmXm5kpGD8k3sGg_myhLfKAGTJp7akb6ieY6y0spI-uIeMI74G2lTOdUCAWGTLzRIAPR8tsg8fS2faDVA7ddzMlWsk/s2752/Gemini_Generated_Image_684y1t684y1t684y.png'/></div>
+]-->
+
+<!--more-->
+
+<h3>Output of Automatic Table of Contents</h3>
+
+<!--[ Automatic Table of Contents ]-->
+<details class="sp toc" open="">
+  <summary data-hide="Hide all" data-show="Show all">Table of Contents</summary>
+  <div class="aToc"></div>
+</details>
+
+<h3>Automatic Table of Contents</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Automatic Table of Contents ]--&gt;
+&lt;details class='sp toc' open&gt;
+  &lt;summary data-show='Show all' data-hide='Hide all'&gt;Table of Contents&lt;/summary&gt;
+  &lt;div class='aToc'&gt;&lt;/div&gt;
+&lt;/details&gt;
+</code>
+</pre>
+
+<h3>Code Block</h3><pre class="code-box"><code class="language-html">&lt;pre&gt;
+&lt;code class="language-html"&gt;
+&lt;!-- [ Paragraph ] --&gt;
+&lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;/code&gt;
+&lt;/pre&gt;</code>
+</pre>
+
+<h3>Output</h3><pre><code class="language-html"><p>This is a paragraph</p></code></pre>
+
+
+<h3>External Link</h3>
+<pre class="code-box"><code class="language-html">
+&lt;a class='extL alt' href='link_here' rel='nofollow noreferrer noopener' target='_blank'&gt;
+  link_title
+&lt;/a&gt;
+</code>
+</pre>
+<h3>Output</h3>
+<a class="extL alt" href="link_here" rel="nofollow noreferrer noopener" target="_blank">
+  link_title
+</a>
+
+<h3>Button</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Button ]--&gt;
+&lt;a class='button' href='link_here'&gt;link_title&lt;/a&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Button ]-->
+<a class="button" href="link_here">link_title</a>
+
+<h3>Button outlined</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Button outlined ]--&gt;
+&lt;a class='button ln' href='link_here'&gt;link_title&lt;/a&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Button outlined ]-->
+<a class="button ln" href="link_here">link_title</a>
+<h3>Button with download icon</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Button with download icon ]--&gt;
+&lt;a class='button' href='link_here'&gt;
+  &lt;i class='icon dl'&gt;&lt;/i&gt;Download
+&lt;/a&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Button with download icon ]-->
+<a class="button" href="link_here"><i class="icon dl"></i>Download</a>
+<h3>Download Box</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Download Box ]--&gt;
+&lt;div class='dlBox'&gt;
+  &lt;!--[ Change data-text='...' atribute to add new file type ]--&gt;
+  &lt;span class='fT' data-text='zip'&gt;&lt;/span&gt;
+  &lt;div class='fN'&gt;
+    &lt;!--[ File name ]--&gt;
+    &lt;span&gt;file_name.zip&lt;/span&gt;
+    &lt;span class='fS'&gt;200KiB&lt;/span&gt;
+  &lt;/div&gt;
+
+  &lt;!--[ Download link (change href='...' atribute to add link download) ]--&gt;
+  &lt;a class='button' aria-label='Download' href='link_here' rel='nofollow noreferrer noopener' target='_blank'&gt;
+    &lt;i class='icon dl'&gt;&lt;/i&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Download Box ]-->
+<div class="dlBox">
+  <!--[ Change data-text='...' atribute to add new file type ]-->
+  <span class="fT" data-text="zip"></span>
+  <div class="fN">
+    <!--[ File name ]-->
+    <span>file_name.zip</span>
+    <span class="fS">200KiB</span>
+  </div>
+
+  <!--[ Download link (change href='...' atribute to add link download) ]-->
+  <a aria-label="Download" class="button" href="link_here" rel="nofollow noreferrer noopener" target="_blank"><i class="icon dl"></i></a>
+</div>
+<h3>Button with demo icon</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Button with demo icon ]--&gt;
+&lt;a class='button' href='link_here'&gt;
+  &lt;i class='icon demo'&gt;&lt;/i&gt;link_title
+&lt;/a&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Button with demo icon ]-->
+<a class="button" href="link_here"><i class="icon demo"></i>link_title</a>
+
+
+<h3>Standard Blockquote</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Standard Blockquote ]--&gt;
+&lt;blockquote&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.&lt;/p&gt;
+  &lt;span&gt;Anonymous&lt;/span&gt;
+&lt;/blockquote&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Standard Blockquote ]-->
+<blockquote>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.</p>
+  <span>Anonymous</span>
+</blockquote>
+
+<h3>Blockquote (Style 1)</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Blockquote (Style 1) ]--&gt;
+&lt;blockquote class='s1'&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.&lt;/p&gt;
+  &lt;span&gt;Anonymous&lt;/span&gt;
+&lt;/blockquote&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Blockquote (Style 1) ]-->
+<blockquote class="s1">
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.</p>
+  <span>Anonymous</span>
+</blockquote>
+
+<h3>Blockquote (Style 2)</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Blockquote (Style 2) ]--&gt;
+&lt;blockquote class='s2'&gt;
+  &lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.&lt;/p&gt;
+  &lt;span&gt;Anonymous&lt;/span&gt;
+&lt;/blockquote&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Blockquote (Style 2) ]-->
+<blockquote class="s2">
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vestibulum dignissim diam, et efficitur felis commodo et. Mauris vel diam pellentesque lorem lacinia luctus.</p>
+  <span>Anonymous</span>
+</blockquote>
+<h3>Note info</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Note info ]--&gt;
+&lt;p class='note'&gt;&lt;b&gt;Info!&lt;/b&gt;&lt;br/&gt;
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+&lt;/p&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Note info ]-->
+<p class="note"><b>Info!</b><br />
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+</p>
+<h3>Note warning</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Note warning ]--&gt;
+&lt;p class='note wr'&gt;&lt;b&gt;Warning!&lt;/b&gt;&lt;br/&gt;
+  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+&lt;/p&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Note warning ]-->
+<p class="note wr"><b>Warning!</b><br />
+  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+</p>
+<h3>Alert default</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Alert default ]--&gt;
+&lt;div class='alert'&gt;&lt;b&gt;Default&lt;/b&gt;
+  A simple default alert - Lorem ipsum dolor sit amet.
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Alert default ]-->
+<div class="alert"><b>Default</b>
+  A simple default alert - Lorem ipsum dolor sit amet.
+</div>
+<h3>Alert outlined</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Alert outlined ]--&gt;
+&lt;div class='alert outline'&gt;&lt;b&gt;Outline&lt;/b&gt;
+  A simple outline alert - Lorem ipsum dolor sit amet.
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Alert outlined ]-->
+<div class="alert outline"><b>Outline</b>
+  A simple outline alert - Lorem ipsum dolor sit amet.
+</div>
+<h3>Alert variant info</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Alert variant info ]--&gt;
+&lt;div class='alert info'&gt;&lt;b&gt;Info!&lt;/b&gt;
+  A simple info alert - Lorem ipsum dolor sit amet.
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Alert variant info ]-->
+<div class="alert info"><b>Info!</b>
+  A simple info alert - Lorem ipsum dolor sit amet.
+</div>
+<h3>Alert variant success</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Alert variant success ]--&gt;
+&lt;div class='alert success'&gt;&lt;b&gt;Success!&lt;/b&gt;
+  A simple success alert - Lorem ipsum dolor sit amet.
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Alert variant success ]-->
+<div class="alert success"><b>Success!</b>
+  A simple success alert - Lorem ipsum dolor sit amet.
+</div>
+<h3>Alert variant warning outlined</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Alert variant warning outlined ]--&gt;
+&lt;div class='alert warning outline'&gt;&lt;b&gt;Warning!&lt;/b&gt;
+  A simple warning alert - Lorem ipsum dolor sit amet.
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Alert variant warning outlined ]-->
+<div class="alert warning outline"><b>Warning!</b>
+  A simple warning alert - Lorem ipsum dolor sit amet.
+</div>
+<h3>Table</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Table ]--&gt;
+&lt;div class='table sticky bordered stripped hovered'&gt;
+  &lt;table&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Position&lt;/th&gt;
+        &lt;th&gt;Office&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;Start date&lt;/th&gt;
+        &lt;th&gt;Salary&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Tiger Nixon&lt;/td&gt;
+        &lt;td&gt;System Architect&lt;/td&gt;
+        &lt;td&gt;Edinburgh&lt;/td&gt;
+        &lt;td&gt;61&lt;/td&gt;
+        &lt;td&gt;2011/04/25&lt;/td&gt;
+        &lt;td&gt;$320,800&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Garrett Winters&lt;/td&gt;
+        &lt;td&gt;Accountant&lt;/td&gt;
+        &lt;td&gt;Tokyo&lt;/td&gt;
+        &lt;td&gt;63&lt;/td&gt;
+        &lt;td&gt;2011/07/25&lt;/td&gt;
+        &lt;td&gt;$170,750&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ashton Cox&lt;/td&gt;
+        &lt;td&gt;Junior Technical Author&lt;/td&gt;
+        &lt;td&gt;San Francisco&lt;/td&gt;
+        &lt;td&gt;66&lt;/td&gt;
+        &lt;td&gt;2009/01/12&lt;/td&gt;
+        &lt;td&gt;$86,000&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Table ]-->
+<div class="table sticky bordered stripped hovered">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Position</th>
+        <th>Office</th>
+        <th>Age</th>
+        <th>Start date</th>
+        <th>Salary</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tiger Nixon</td>
+        <td>System Architect</td>
+        <td>Edinburgh</td>
+        <td>61</td>
+        <td>2011/04/25</td>
+        <td>$320,800</td>
+      </tr>
+      <tr>
+        <td>Garrett Winters</td>
+        <td>Accountant</td>
+        <td>Tokyo</td>
+        <td>63</td>
+        <td>2011/07/25</td>
+        <td>$170,750</td>
+      </tr>
+      <tr>
+        <td>Ashton Cox</td>
+        <td>Junior Technical Author</td>
+        <td>San Francisco</td>
+        <td>66</td>
+        <td>2009/01/12</td>
+        <td>$86,000</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h3>Steps</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Steps ]--&gt;
+&lt;ol class='steps'&gt;
+  &lt;li&gt;step_1&lt;/li&gt;
+  &lt;li&gt;step_2&lt;/li&gt;
+  &lt;li&gt;step_3&lt;/li&gt;
+&lt;/ol&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Steps ]-->
+<ol class="steps">
+  <li>step_1</li>
+  <li>step_2</li>
+  <li>step_3</li>
+</ol>
+<h3>Multi-tabs Code Block Highlighter</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Multi-tabs Code Block Highlighter ]--&gt;
+&lt;div class='pre tabs'&gt;
+  &lt;!--[ Active function ]--&gt;
+  &lt;input id='preT1-1' type='radio' name='preTab1' checked/&gt;
+  &lt;input id='preT1-2' type='radio' name='preTab1'/&gt;
+  &lt;input id='preT1-3' type='radio' name='preTab1'/&gt;
+  &lt;input id='preT1-4' type='radio' name='preTab1'/&gt;
+  
+  &lt;!--[ Header/title ]--&gt;
+  &lt;div&gt;
+    &lt;!--[ Change atribute data-text='...' to replace title ]--&gt;
+    &lt;label for='preT1-1' data-text='HTML'&gt;&lt;/label&gt;
+    &lt;label for='preT1-2' data-text='CSS'&gt;&lt;/label&gt;
+    &lt;label for='preT1-3' data-text='JS'&gt;&lt;/label&gt;
+    &lt;label for='preT1-4' data-text='JSON'&gt;&lt;/label&gt;
+  &lt;/div&gt;
+
+  &lt;!--[ Content ]--&gt;
+  &lt;pre class='preC1-1' data-source='src/index.html'&gt;&lt;code&gt;[HTML] escaped_code_here&lt;/code&gt;&lt;/pre&gt;
+  &lt;pre class='preC1-2' data-source='src/style.css'&gt;&lt;code&gt;[CSS] escaped_code_here&lt;/code&gt;&lt;/pre&gt;
+  &lt;pre class='preC1-3' data-source='src/main.js'&gt;&lt;code&gt;[JS] escaped_code_here&lt;/code&gt;&lt;/pre&gt;
+  &lt;pre class='preC1-4' data-source='src/rules.json'&gt;&lt;code&gt;[JSON] escaped_code_here&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Multi-tabs Code Block Highlighter ]-->
+<div class="pre tabs">
+  <!--[ Active function ]-->
+  <input checked="" id="preT1-1" name="preTab1" type="radio" />
+  <input id="preT1-2" name="preTab1" type="radio" />
+  <input id="preT1-3" name="preTab1" type="radio" />
+  <input id="preT1-4" name="preTab1" type="radio" />
+  
+  <!--[ Header/title ]-->
+  <div>
+    <label data-text="HTML"></label>
+    <label data-text="CSS"></label>
+    <label data-text="JS"></label>
+    <label data-text="JSON"></label>
+  </div>
+
+  <!--[ Content ]-->
+  <pre class="preC1-1" data-source="src/index.html"><code>[HTML] escaped_code_here</code></pre>
+  <pre class="preC1-2" data-source="src/style.css"><code>[CSS] escaped_code_here</code></pre>
+  <pre class="preC1-3" data-source="src/main.js"><code>[JS] escaped_code_here</code></pre>
+  <pre class="preC1-4" data-source="src/rules.json"><code>[JSON] escaped_code_here</code></pre>
+</div>
+
+<h3>Accordion</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Accordion ]--&gt;
+&lt;details class='ac'&gt;
+  &lt;summary&gt;Title_here&lt;/summary&gt;
+  &lt;div&gt;
+    &lt;p&gt;text_here&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/details&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Accordion ]-->
+<details class="ac">
+  <summary>Title_here</summary>
+  <div>
+    <p>text_here</p>
+  </div>
+</details>
+<h3>Defer YouTube</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Defer YouTube ]--&gt;
+&lt;div class='videoYt'&gt;
+  &lt;iframe class='lazyload'
+    data-src='https://www.youtube.com/embed/video_id'
+    title='YouTube video player'
+    frameborder='0'
+    allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+    referrerpolicy='strict-origin-when-cross-origin'
+    allowfullscreen&gt;
+  &lt;/iframe&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Defer YouTube ]-->
+<div class="videoYt">
+  <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="lazyload" data-src="https://www.youtube.com/embed/video_id" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" title="YouTube video player"></iframe>
+</div>
+
+
+<h3>Post Pagination (Next Page)</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;div id='postSplit'&gt;
+page_1_contents
+
+&lt;!--nextpage--&gt;
+page_2_contents
+
+&lt;!--nextpage--&gt;
+page_3_contents
+
+&lt;!--nextpage--&gt;
+page_4_contents
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<div id="postSplit">
+page_1_contents
+
+<!--nextpage-->
+page_2_contents
+
+<!--nextpage-->
+page_3_contents
+
+<!--nextpage-->
+page_4_contents
+</div>
+
+<h3>Standard image</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Standard image ]--&gt;
+&lt;img class='full' alt='alt_here' width='1280' height='720' src='image_link'/&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Standard image ]-->
+<img alt="alt_here" class="full" height="720" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" width="1280" />
+
+<h3>Images with Grid Layout</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Images with Grid Layout ]--&gt;
+&lt;div class='psImg grImg'&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Images with Grid Layout ]-->
+<div class="psImg grImg">
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+</div>
+
+<h3>Images with Show All Function</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Images with Show All Function ]--&gt;
+&lt;input hidden class='inImg' id='hideImg1' type='checkbox'&gt;
+&lt;div class='psImg hdImg'&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  
+  &lt;div class='btImg'&gt;
+    &lt;!--[ Image acting as a button ]--&gt;
+    &lt;img alt='image_alt' src='image_link'/&gt;
+    
+    &lt;!--[ Button to activate ]--&gt;
+    &lt;label for='hideImg1' aria-label='Show all images'&gt;Show All&lt;/label&gt;
+  &lt;/div&gt;
+
+  &lt;!--[ Hide the rest of images here ]--&gt;
+  &lt;div class='psImg shImg'&gt;
+    &lt;img alt='image_alt' src='image_link'/&gt;
+    &lt;img alt='image_alt' src='image_link'/&gt;
+    &lt;img alt='image_alt' src='image_link'/&gt;
+    &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Images with Show All Function ]-->
+<input class="inImg" hidden="" id="hideImg1" type="checkbox" />
+<div class="psImg hdImg">
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  
+  <div class="btImg">
+    <!--[ Image acting as a button ]-->
+    <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+    
+    <!--[ Button to activate ]-->
+    <label aria-label="Show all images">Show All</label>
+  </div>
+
+  <!--[ Hide the rest of images here ]-->
+  <div class="psImg shImg">
+    <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+    <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+    <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+    <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  </div>
+</div>
+
+
+<h3>Images with Scroll Layout (Style 1)</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Images with Scroll Layout (Style 1) ]--&gt;
+&lt;div class='glImg'&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Images with Scroll Layout (Style 1) ]-->
+<div class="glImg">
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+</div>
+
+<h3>Images with Scroll Layout (Style 2)</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Images with Scroll Layout (Style 2) ]--&gt;
+&lt;div class='psImg scImg scrlH'&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+  &lt;img alt='image_alt' src='image_link'/&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Images with Scroll Layout (Style 2) ]-->
+<div class="psImg scImg scrlH">
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+  <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+</div>
+
+
+<h3>Image Center with Caption</h3>
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Image with Caption ]--&gt;
+&lt;table class="tr-caption-container" style="margin:0 auto; text-align:center;"&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;
+        &lt;img alt="image_alt" src="image_link" /&gt;
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="tr-caption"&gt;caption_here&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+<!--[ Image with Caption ]-->
+<table class="tr-caption-container" style="margin: 0px auto; text-align: center;">
+  <tbody>
+    <tr>
+      <td>
+        <img alt="image_alt" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" />
+      </td>
+    </tr>
+    <tr>
+      <td class="tr-caption">caption_here</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Related Posts</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;div class='pRelate'&gt;
+  &lt;!--[ Related title ]--&gt;
+  &lt;b&gt;You may want to read this post :&lt;/b&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href='post_link'&gt;post_title&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href='post_link'&gt;post_title&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href='post_link'&gt;post_title&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<div class="pRelate">
+  <!--[ Related title ]-->
+  <b>You may want to read this post :</b>
+  <ul>
+    <li><a href="post_link">post_title</a></li>
+    <li><a href="post_link">post_title</a></li>
+    <li><a href="post_link">post_title</a></li>
+  </ul>
+</div>
+<h3>Automatic Related Posts</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Automatic Related Posts ]--&gt;
+&lt;details class='sp arp' open&gt;
+  &lt;summary data-show='Show all' data-hide='Hide all'&gt;Related Posts&lt;/summary&gt;  
+  &lt;div class='aRel'&gt;&lt;/div&gt;
+&lt;/details&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Automatic Related Posts ]-->
+<details class="sp arp" open="">
+  <summary data-hide="Hide all" data-show="Show all">Related Posts</summary>  
+  <div class="aRel"></div>
+</details>
+
+<h3>Explicitly Sets Post Thumbnail</h3>
+
+<pre class="code-box"><code class="language-html">
+&lt;!--[ Explicitly sets post thumbnail ]--&gt;
+&lt;!--[
+  &lt;div class='separator'&gt;&lt;img src='image_src'/&gt;&lt;/div&gt;
+]--&gt;
+
+&lt;!--more--&gt;
+</code>
+</pre>
+
+<h3>Output</h3>
+
+<!--[ Explicitly sets post thumbnail ]-->
+<!--[
+  <div class='separator'><img src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKslFY0B7Qlpfl9NrQiqShweRXgBIVz5G-hUvJLeAdKwf_OfEndQSIFCl1Sx4YJ48k8vllR9Kmj1f5jIzrNapTYMHHkKOnmObGjYz1J583ptsz2ZIvrIZr1SxWQcCq1xmk21VK0zrC5_Xrj7NW_aJofJmzjmnpekpUKdU8I3gYZXrS7aM0zr7vrloX018/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png'/></div>
+]-->
+
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3NxVr2P1XPFBF5_eKf19ZSpjY1wSvG_YHx3ad1bSmb3VKDgVB2shtRCVqTF1_h83jqFSSKQCJ2Oqnow6ZAW75w_dPHIOgp4YtplInqnYqaeoFQn__g38neS14VeJYpu0Pu6p7HatLoJkY7eclcOh9ULjMzTzfRzysG26unprm9IbcSdRcPpU_9xa_4q8/s32/ChatGPT_Image_Jan_15__2026__08_42_45_PM-removebg-preview%20(3).png" style="margin-left: 1em; margin-right: 1em; text-align: center;"><img border="0" data-original-height="32" data-original-width="32" height="32" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3NxVr2P1XPFBF5_eKf19ZSpjY1wSvG_YHx3ad1bSmb3VKDgVB2shtRCVqTF1_h83jqFSSKQCJ2Oqnow6ZAW75w_dPHIOgp4YtplInqnYqaeoFQn__g38neS14VeJYpu0Pu6p7HatLoJkY7eclcOh9ULjMzTzfRzysG26unprm9IbcSdRcPpU_9xa_4q8/s1600/ChatGPT_Image_Jan_15__2026__08_42_45_PM-removebg-preview%20(3).png" width="32" /></a><!--more-->
+
+
+<div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s1536/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1024" data-original-width="1536" height="213" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpwSM4X3imdKJgW16KCXpb0fmwuc8COjD0Eu-Th4Kzvvc3zZXsw1yZotEdwVf61h8OHX8U9DzQScdPGkys8axR_z-zojCOiDmYrfijLIHVyZaKkw-AQd0-8J-RhxQMN0drm8Jo0DtK1DHNpAFwN9rE8flU9QLK-dtf79Z5OtX50oslEkGDArwld2L9zKc/s320/ChatGPT%20Image%20Jan%2015,%202026,%2008_42_45%20PM.png" width="320" /></a></div><br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAbzZD1-fMB9aEqmCWCG7xWR2VC3Rq4JzkQstMeGbUk-83ptnpH5OoQyNd_icgcXLwkqsQ-L-upTCim_S_RgdF3pehz2FJhVw3aI0OQhdKiZgqoJwSzc1QPuBKuBo8glqLEqjYMSc7Y7vyh9T3fkw1eFp9FKlNdRoG5fCEFteQB70sM8iJn8ga9orBjc4/s494/ChatGPT.png" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="159" data-original-width="494" height="103" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAbzZD1-fMB9aEqmCWCG7xWR2VC3Rq4JzkQstMeGbUk-83ptnpH5OoQyNd_icgcXLwkqsQ-L-upTCim_S_RgdF3pehz2FJhVw3aI0OQhdKiZgqoJwSzc1QPuBKuBo8glqLEqjYMSc7Y7vyh9T3fkw1eFp9FKlNdRoG5fCEFteQB70sM8iJn8ga9orBjc4/s320/ChatGPT.png" width="320" /></a></div><br />
